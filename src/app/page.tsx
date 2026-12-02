@@ -87,7 +87,7 @@ export default function Home() {
               </a> */}
 
             </div>
-            <div className="flex flex-wrap gap-4">
+            <div className="flex md:flex-wrap gap-4">
             {/* 1. VIEW MY WORK BUTTON */}
             <Link
               href="/resume"
