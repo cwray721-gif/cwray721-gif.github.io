@@ -16,17 +16,11 @@ export default function Navbar() {
     { href: "/game-design", label: "Game Design", icon: Dices },
     { href: "/prose-fiction", label: "Prose Fiction", icon: BookOpenText },
   ];
-  // var dropdownMenu = document.getElementById('dropdownNavbar');
-  // var dropdownToggle = document.getElementById('dropdownNavbarLink');
-  // const dropdownMenu = useState(null);
   const [isActive, setIsActive] = useState(false);
-    // function toggleDropdown() {
-    //   dropdownMenu?.classList.toggle('hidden');
-    // }
+
 
   function toggleDropdown() {
       setIsActive(!isActive);
-      // dropdownMenu.current?.classList.toggle('hidden');
   }
 
   return (
@@ -65,7 +59,7 @@ export default function Navbar() {
           </div>
         </div>
       </div>
-      <div id="dropdownNavbar" className={isActive ? "z-10 block bg-beige border border-gray-500 rounded-lg shadow-lg w-full" : "z-10 hidden bg-beige border border-gray-500 rounded-lg shadow-lg w-full"} >
+      <div id="dropdownNavbar" className={isActive ? "z-10 block border-t-2 bg-beige w-full" : "z-10 hidden bg-beige w-full"} >
               {links.map((link) => {
               const Icon = link.icon;
               const isActive = pathname === link.href;
@@ -73,7 +67,7 @@ export default function Navbar() {
                 <Link
                   key={link.href}
                   href={link.href}
-                  className={`flex items-center space-x-2 text-2xl font-medium transition-colors ${
+                  className={`flex items-center space-x-2 text-2xl font-medium border-b-2 border-gray-500 transition-colors ${
                     isActive
                       ? "text-green-800"
                       : "text-gray-700 hover:text-gray-900"
