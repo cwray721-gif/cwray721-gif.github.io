@@ -59,7 +59,7 @@ export default function Navbar() {
           </div>
         </div>
       </div>
-      <div id="dropdownNavbar" className={isActive ? "z-10 block border-t-2 bg-beige w-full" : "z-10 hidden bg-beige w-full"} >
+      <div id="dropdownNavbar" onClick={toggleDropdown} className={isActive ? "z-10 block border-t-2 bg-beige w-full" : "z-10 hidden bg-beige w-full"} >
               {links.map((link) => {
               const Icon = link.icon;
               const isActive = pathname === link.href;
