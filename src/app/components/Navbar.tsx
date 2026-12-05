@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { User, Briefcase, FolderGit2, NotebookPen, Dices, BookOpenText, TextAlignStart, Menu } from "lucide-react";
-import {useState} from "react";
+import { useEffect, useRef, useState } from "react";
 
 export default function Navbar() {
   const pathname = usePathname();
@@ -16,15 +16,28 @@ export default function Navbar() {
     { href: "/game-design", label: "Game Design", icon: Dices },
     { href: "/prose-fiction", label: "Prose Fiction", icon: BookOpenText },
   ];
-  const [isActive, setIsActive] = useState(false);
+  const [isActive,  setIsActive] = useState(false);
+  const navbarRef = useRef<HTMLElement>(null);
 
+  useEffect(() => {
+    if (!isActive) return;
+
+    function closeOnOutsideClick(event: PointerEvent) {
+      if (event.target instanceof Node && !navbarRef.current?.contains(event.target)) {
+        setIsActive(false);
+      }
+    }
+
+    document.addEventListener("pointerdown", closeOnOutsideClick);
+    return () => document.removeEventListener("pointerdown", closeOnOutsideClick);
+  }, [isActive]);
 
   function toggleDropdown() {
-      setIsActive(!isActive);
+    setIsActive((active) => !active);
   }
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-beige backdrop-blur-md border-b border-gray-200">
+    <nav ref={navbarRef} className="fixed top-0 left-0 right-0 z-50 bg-beige backdrop-blur-md border-b border-gray-200">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           <div className="flex-shrink-0">
@@ -59,7 +72,7 @@ export default function Navbar() {
           </div>
         </div>
       </div>
-      <div id="dropdownNavbar" className={isActive ? "z-10 block border-t-2 bg-beige w-full" : "z-10 hidden bg-beige w-full"} >
+      <div id="dropdownNavbar" onClick={toggleDropdown} className={isActive ? "z-10 block border-t-2 bg-beige w-full" : "z-10 hidden bg-beige w-full"} >
               {links.map((link) => {
               const Icon = link.icon;
               const isActive = pathname === link.href;
