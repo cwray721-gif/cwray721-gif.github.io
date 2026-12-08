@@ -21,6 +21,9 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
+      <head>
+        <script defer src="https://cloud.umami.is/script.js" data-website-id="a0cf3b0c-fc8c-4e62-a61c-82e677e80ac6"></script>
+      </head>
       <body className={quando.className}>
         <Navbar />
         <div>
