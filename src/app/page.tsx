@@ -129,6 +129,10 @@ export default function Home() {
         </Link>
 
       </div>
+
+      <div className="space-y-6 order-3 md:order-2 flex justify-center items-center">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/iK4MIw4eyp0?si=aLpfgbRqBDrm7uXp" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"></iframe>
+      </div>
       
       <div className="space-y-6 order-3 md:order-2">
           <h1 className="text-5xl font-extrabold tracking-tight text-gray-200 sm:text-6xl min-h-[80px] pt-16">About Me</h1>
