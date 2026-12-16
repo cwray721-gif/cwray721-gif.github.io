@@ -9,7 +9,7 @@ export const projects: ProjectItem[] = [
       pages: "8",
       photo: "/FoodfortheSea.png",
       fit: "cover",
-      color: "blue"
+      color: "red"
     },  
     {
       title: "The Wash",
@@ -19,7 +19,7 @@ export const projects: ProjectItem[] = [
       pages: "23",
       photo: "/Placeholder.png",
       fit: "contain",
-      color: "blue"
+      color: "indigo"
     },
     {
       title: "Delta Green-1:1-Jessica's Bodies",
@@ -29,7 +29,7 @@ export const projects: ProjectItem[] = [
       pages: "60",
       photo: "/JessicasBodies.png",
       fit: "cover",
-      color: "blue"
+      color: "teal"
     },
     {
       title: "Omar and the Wizard",
@@ -39,7 +39,7 @@ export const projects: ProjectItem[] = [
       pages: "7",
       photo: "/Omar&theWizard.png",
       fit: "cover",
-      color: "blue"
+      color: "indigo"
     },
     {
       title: "Otto",
@@ -49,7 +49,7 @@ export const projects: ProjectItem[] = [
       pages: "41",
       photo: "/Otto.png",
       fit: "cover",
-      color: "blue"
+      color: "indigo"
     },
     {
       title: "The Interim",
@@ -59,7 +59,7 @@ export const projects: ProjectItem[] = [
       pages: "8",
       photo: "/Placeholder.png",
       fit: "contain",
-      color: "blue"
+      color: "indigo"
     },
     {
       title: "The Round",
@@ -69,7 +69,7 @@ export const projects: ProjectItem[] = [
       pages: "11",
       photo: "/Placeholder.png",
       fit: "contain",
-      color: "blue"
+      color: "indigo"
     },
     {
       title: "BOOM!",
@@ -79,7 +79,7 @@ export const projects: ProjectItem[] = [
       pages: "8",
       photo: "/Boom.png",
       fit: "cover",
-      color: "blue"
+      color: "teal"
     },
     {
       title: "Yorick",
@@ -89,7 +89,7 @@ export const projects: ProjectItem[] = [
       pages: "16",
       photo: "/Placeholder.png",
       fit: "contain",
-      color: "blue"
+      color: "teal"
     },
     {
       title: "Wellness",
@@ -99,7 +99,7 @@ export const projects: ProjectItem[] = [
       pages: "25",
       photo: "/Placeholder.png",
       fit: "contain",
-      color: "blue"
+      color: "teal"
     },
     {
       title: "Rum & Coke",
@@ -109,7 +109,7 @@ export const projects: ProjectItem[] = [
       pages: "115",
       photo: "/Rum&Coke.png",
       fit: "cover",
-      color: "blue"
+      color: "teal"
     },
     {
       title: "Connect the Dots",
@@ -119,7 +119,7 @@ export const projects: ProjectItem[] = [
       pages: "9",
       photo: "/ConnectTheDots.png",
       fit: "cover",
-      color: "blue"
+      color: "teal"
     },
     {
       title: "I Challenge You to a Duel",
@@ -129,7 +129,7 @@ export const projects: ProjectItem[] = [
       pages: "9",
       photo: "/IChallengeYoutoaDuel.png",
       fit: "cover",
-      color: "blue"
+      color: "teal"
     },
     {
       title: "There is No Such Thing as the Enchilada Hut",
@@ -139,7 +139,7 @@ export const projects: ProjectItem[] = [
       pages: "10",
       photo: "/Placeholder.png",
       fit: "contain",
-      color: "blue"
+      color: "teal"
     },
   ];
 
